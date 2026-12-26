@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-26",
+    "tags": [
+      "Actualité"
+    ],
+    "regions": [
+      "francophonie"
+    ],
+    "briefs": [
+      {
+        "tag": "Actualité",
+        "title": "Un enfant de 6 ans et sa mère en urgence absolue après avoir été percutés par deux trains à Bernay : ce que l'on sait",
+        "body": "Une femme et son fils de six ans ont été percutés par deux trains successifs à Bernay dans l'Eure, vendredi 25 décembre 2026. • © France télévisions Baptiste Renaut Publié le25/12/2026 à 18h19 Mis à jour le25/12/2026 à 19h38 Temps de lecture : 1 min Normandie Ajouter comme source préférée Deux personnes, un enfant et une femme, ont été heurtées par deux trains, vendredi 25 décembre 2026, sur une voie ferroviaire à Bernay, dans l'Eure, provoquant l’interruption du trafic SNCF entre Bernay et Lisieux. Les deux victimes sont en urgence absolue La circulation des trains est totalement interrompue entre Bernay (Eure) et Lisieux (Calvados), sur la ligne SNCF Paris-Caen-Cherbourg, après que deux personnes ont été heurtées par des trains en pleine voie, a annoncé la SNCF, vendredi 25 décembre, peu après 16h30. \"La circulation des trains est interrompue dans les deux sens entre Bernay et Lisieux le temps que les équipes spécialisées se rendent sur place\", indique la compagnie ferroviaire. 🔴 #FlashInfoTraficNomadTrain 17h52 ⚠️ Accident de personne entre Bernay et Lisieux sur la ligne Paris - Caen - Cherbourg. ➡️ La circulation des trains est toujours interrompue dans les deux sens entre Bernay et Lisieux. Les pompiers, les force de l'ordre ainsi que les équipes SNCF sont sur place. Des retards ainsi que des suppressions avec reports sont prévus. ❌ 3378 supprimé ↪️ Report 3380 ❌ 3349 supprimé ↪️ Report 3351 ⌚ L'heure de reprise normale de la circulation est toujours estimée à 18h20. 🟣 Les conditions d’échange et de remboursement ont été assouplies, faites votre demande via ce lien : https://t.co/wNfv9SPuIl 🤳 Je reste à votre disposition. Deux personnes, un enfant de six ans et sa mère âgée d'une quarantaine d'années, ont été successivement percutées par deux trains en pleine voie ferroviaire, à la sortie ouest de la commune de Bernay (Eure), selon les premières informations communiquées par la SNCF Les deux victimes se trouvaient au niveau du viaduc de la Planquette dans une zone rurale pour une raison que l'on ignore, l'accident n'étant intervenu ni près de la gare de Bernay, ni près d'un passage à niveau. L'enfant aurait été heurté le premier par un train, et la femme par un second train, informe la SNCF. Les deux blessés sont en urgence absolue, polytraumatisés.",
+        "source": "France Info",
+        "pub_date": "25 December 2026",
+        "auto": true,
+        "link": "https://france3-regions.franceinfo.fr/normandie/eure/un-enfant-de-6-ans-et-une-femme-percutes-par-des-trains-la-circulation-sncf-interrompue-entre-bernay-et-lisieux-3471647.html#xtor=RSS-3-[lestitres]",
+        "region": "francophonie"
+      }
+    ],
+    "vocab": [],
+    "word_count": 376,
+    "auto": true
+  },
+  {
     "date": "2026-12-25",
     "tags": [
       "Actualité"
@@ -669,30 +693,6 @@
     ],
     "vocab": [],
     "word_count": 266,
-    "auto": true
-  },
-  {
-    "date": "2026-11-26",
-    "tags": [
-      "Actualité"
-    ],
-    "regions": [
-      "francophonie"
-    ],
-    "briefs": [
-      {
-        "tag": "Actualité",
-        "title": "Mobilisation des étudiants : \"Il faut que les blocages cessent, c'est inacceptable\", affirme Philippe Baptiste",
-        "body": "(Nouvelle fenêtre) ou franceinfo.Sans paiement. Sans abonnement. Vous ne pouvez plus participer au liveVous avez posté un message contraire aux règles du Live avec votre compte xxxx@xxx.xxNous vous rappellons que votre participation doit se faire dans le respect de la loi, des personnes et des règles du Live que vous pouvez consulter ici :Consultez les règles du Live ,Bienvenue sur l'espace participatif du Live.Avant de commencer :Participez toujours au Live dans le respect de la loi et des personnes.Consultez les règles du LiveNous ne publions pas tous les messages afin que le Live reste lisible pour tous. Nous faisons aussi de notre mieux pour vous répondre. Participer au liveParticipez toujours dans le respect de la loi et des personnes.Écrivez votre question ou réaction350 caractères max conseillés.Photo (en option) 1.5 Mo max. Format .gif, .jpg, .jpeg, ou .png0 / 9990 sur 999 caractères Votre fichier est trop lourdLa photo n'a pu être ajoutée à votre message car le fichier est trop lourd.Veuillez réessayer avec un fichier image de moins de 1.5 Mo.",
-        "source": "France Info",
-        "pub_date": "26 November 2026",
-        "auto": true,
-        "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-les-organisations-veulent-maintenir-la-pression-malgre-le-recul-des-blocages-une-manifestation-prevue-dans-l-apres-midi_8300754.html#xtor=RSS-3-[lestitres]",
-        "region": "francophonie"
-      }
-    ],
-    "vocab": [],
-    "word_count": 171,
     "auto": true
   }
 ]
