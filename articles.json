@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-27",
+    "tags": [
+      "Actualité"
+    ],
+    "regions": [
+      "francophonie"
+    ],
+    "briefs": [
+      {
+        "tag": "Actualité",
+        "title": "Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
+        "body": "Une adolescente âgée de 15 ans est portée disparue depuis la nuit du 23 au 24 décembre 2026 en Meurthe-et-Moselle. (VALENTIN VIE / MAXPPP) Une disparition inquiétante juste avant le réveillon de Noël. Joy Valentin, une adolescente âgée de 15 ans, est portée disparue depuis la nuit du mercredi 23 au jeudi 24 décembre en Meurthe-et-Moselle. Alors qu'un avis de recherche national a été émis, franceinfo vous résume ce que l'on sait de la disparition de cette jeune fille. L'adolescente a quitté son domicile situé dans la petite commune de Bauzemont, à une trentaine de kilomètres de Nancy, dans la nuit de mercredi à jeudi, vers 3 heures du matin, comme en témoigne la vidéosurveillance d'un voisin, selon un point du Service d'informations et de relations publiques des armées (Sirpa). Sa disparition a été signalée par sa famille dès jeudi matin. \"Nous n'avons pas de nouvelles [de l'adolescente] alors qu'elle est une fille qui normalement communique\", a déploré, lors d'un point-presse samedi matin, le lieutenant-colonel Pascal Kleck, commandant du groupement de gendarmerie de Meurthe-et-Moselle. Tandis qu'une enquête pour disparition inquiétante a été ouverte sous l'autorité du procureur de la République de Nancy, le gendarme a invité \"toutes les personnes qui auraient des renseignements [sur l'adolescente] ou qui l'auraient vue à se signaler à la gendarmerie\" de Lunéville. Si la thèse \"accidentelle est également étudiée, (...) nous n'écartons aucune piste\", a-t-il fait savoir. \"Tous les moyens ont été mobilisés pour retrouver Joy Valentin, dont la disparition nous a été signalée il y a maintenant quarante-huit heures\", a déclaré Hélène Geromini, sous-préfète du Val-de-Briey, lors de ce même point-presse, samedi en début de matinée. \"La trottinette de cette jeune fille ainsi que sa cigarette électronique ont été retrouvées\", a annoncé Hélène Geromini, jugeant qu'il était \"nécessaire d'élargir le spectre des recherches\". \"Nous sommes à la recherche du moindre indice\", a-t-elle souligné. D'après le procureur adjoint de Nancy, Amaury Lacôte, la trottinette \"a été retrouvée au fond d'un canal\". En fin de journée samedi, le parquet de Nancy a déclaré que le téléphone portable de la jeune femme avait \"été retrouvé immergé à proximité de la trottinette\".",
+        "source": "France Info",
+        "pub_date": "26 December 2026",
+        "auto": true,
+        "link": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]",
+        "region": "francophonie"
+      }
+    ],
+    "vocab": [],
+    "word_count": 354,
+    "auto": true
+  },
+  {
     "date": "2026-12-26",
     "tags": [
       "Actualité"
@@ -669,30 +693,6 @@
     ],
     "vocab": [],
     "word_count": 216,
-    "auto": true
-  },
-  {
-    "date": "2026-11-27",
-    "tags": [
-      "Actualité"
-    ],
-    "regions": [
-      "francophonie"
-    ],
-    "briefs": [
-      {
-        "tag": "Actualité",
-        "title": "Le PIB recule de 0,2% en France au troisième trimestre, après une révision à la baisse de l'Insee",
-        "body": "Les locaux de l'Institut national de la statistique et des études économiques à Lille, le 3 septembre 2024. (THIERRY THOREL / MAXPPP) Le produit intérieur brut français a reculé de 0,2% au troisième trimestre, après avoir stagné au deuxième trimestre, a annoncé vendredi 27 novembre l'Insee, qui a revu en baisse sa première estimation qui mesurait un recul de 0,1% au troisième trimestre. Au total, \"l'acquis de croissance\" à la fin du troisième trimestre, c'est-à-dire ce que serait la croissance sur l'année si le PIB restait stable au quatrième trimestre, est de 0,1%, rendant difficile d'atteindre le taux de 0,5% toujours pronostiqué par le gouvernement. L'Insee a également publié les chiffres provisoires de l'inflation, qui a ralenti à 2,9% sur un an en novembre, après 3,4% en octobre. Sur un mois, par rapport à octobre, les prix ont baissé de 0,7% après avoir augmenté de 0,4% le mois précédent, précise l'Institut national de la statistique. Enfin les dépenses de consommation des ménages français en biens ont été stables en octobre, après avoir baissé en septembre et en août, a ajouté l'Insee vendredi. La nouvelle baisse de la consommation d'énergie (-2,9%), est compensée par le rebond de la consommation en biens fabriqués (+1,3%), tandis que la consommation alimentaire n'a presque pas bougé (-0,1%), explique l'Institut national de la statistique, qui en profite pour réviser à la baisse la consommation des ménages au mois de septembre (-0,9%, contre -0,5% initialement annoncé). Article rédigé par franceinfo avec AFP France Télévisions Vous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google. Comment ça marche ?",
-        "source": "France Info",
-        "pub_date": "27 November 2026",
-        "auto": true,
-        "link": "https://www.franceinfo.fr/economie/croissance/le-pib-recule-de-0-2-en-france-au-troisieme-trimestre-apres-une-revision-a-la-baisse-de-l-insee_8302671.html#xtor=RSS-3-[lestitres]",
-        "region": "francophonie"
-      }
-    ],
-    "vocab": [],
-    "word_count": 266,
     "auto": true
   }
 ]
