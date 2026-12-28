@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-28",
+    "tags": [
+      "Actualité"
+    ],
+    "regions": [
+      "francophonie"
+    ],
+    "briefs": [
+      {
+        "tag": "Actualité",
+        "title": "Une cellule de régularisation ouverte sur le site des impôts dès le 1er janvier pour les repentis fiscaux",
+        "body": "Comment certains des plus hauts patrimoines de France ont échappé à l'impôt sur le revenu il y a dix ans Seules les démarches spontanées seront recevables. Il ne s'agit pas d'une amnistie fiscale. Cette cellule permettra à ceux qui la sollicitent de régulariser leur situation, de payer les impôts qu'ils doivent mais les pénalités à acquitter seront un peu adoucies pour inciter les contribuables fraudeurs à se présenter. Le taux réduit de ces pénalités \"dépendra de la gravité de ce qu'a fait le contribuable\", précise à France Inter Amélie Verdier, directrice générale des Finances publiques. Elle invite d'ailleurs les personnes potentiellement concernées à se présenter le plus vite possible car l'intelligence artificielle permet aujourd'hui d'intensifier la chasse aux fraudeurs. \"Le déploiement de ce dispositif s'inscrit dans le prolongement des mesures des dernières années visant à renforcer résolument la lutte contre la fraude fiscale (...) et en cohérence avec le souhait de toujours mieux différencier les contribuables qui souhaitent spontanément corriger des erreurs, des fraudeurs\", écrit Bercy dans un communiqué. Le contrôle fiscal rapporte en moyenne chaque année dix milliards d'euros. Une précédente cellule de régularisation, en 2009, avait permis de récupérer un milliard d'euros en plus, en droits, pénalités et intérêts de retard, auprès de 4 700 fraudeurs repentis.",
+        "source": "France Info",
+        "pub_date": "28 December 2026",
+        "auto": true,
+        "link": "https://www.franceinfo.fr/economie/impots/une-cellule-de-regularisation-ouverte-sur-le-site-des-impots-des-le-1er-janvier-pour-les-repentis-fiscaux_8346797.html#xtor=RSS-3-[lestitres]",
+        "region": "francophonie"
+      }
+    ],
+    "vocab": [],
+    "word_count": 209,
+    "auto": true
+  },
+  {
     "date": "2026-12-27",
     "tags": [
       "Actualité"
@@ -669,30 +693,6 @@
     ],
     "vocab": [],
     "word_count": 214,
-    "auto": true
-  },
-  {
-    "date": "2026-11-28",
-    "tags": [
-      "Actualité"
-    ],
-    "regions": [
-      "francophonie"
-    ],
-    "briefs": [
-      {
-        "tag": "Actualité",
-        "title": "Roland Lescure voit un \"avertissement\" dans la décision de S&P et maintient l'objectif d'un déficit public à 5% en 2027",
-        "body": "Un calcul \"technique\" qui illustre un \"décrochage\" économique : que signifie l'annonce de l'entrée en récession de la France ? Alors que le PIB français a reculé de 0,2% au troisième trimestre, selon les chiffres de l'Insee publiés vendredi 27 novembre, Roland Lescure reconnaît que l'économie française est \"sous pression\", mais anticipe un rebond au quatrième trimestre. Le ministre évoque des \"facteurs exceptionnels, notamment la canicule qui a pesé sur l'activité\". \"Il faut qu'on tienne le 5%, et pas pour me faire plaisir, mais pour rassurer tout le monde sur le fait que la France est capable de mettre ses finances publiques sur les rails\", insiste-t-il. \"La confiance aujourd'hui, c'est ce qui nous manque\", regrette-t-il. Interrogé sur la nécessité de réaliser de nouvelles économies, le ministre répond par l'affirmative. \"Tout ce qu'on dépense d'un côté, il faut pouvoir le trouver de l'autre\", explique-t-il. \"Si on ne veut pas le financer par des dettes supplémentaires, il faut faire des économies ailleurs.\" Roland Lescure appelle les sénateurs, les députés et le gouvernement à trouver un compromis budgétaire dans les prochaines semaines. \"On peut y arriver et je pense qu'on va y arriver\", assure-t-il. Article rédigé par franceinfo Radio France Vous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google. Comment ça marche ?",
-        "source": "France Info",
-        "pub_date": "28 November 2026",
-        "auto": true,
-        "link": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/roland-lescure-voit-un-avertissement-dans-la-decision-de-s-p-et-maintient-l-objectif-d-un-deficit-public-a-5-en-2027_8304339.html#xtor=RSS-3-[lestitres]",
-        "region": "francophonie"
-      }
-    ],
-    "vocab": [],
-    "word_count": 216,
     "auto": true
   }
 ]
