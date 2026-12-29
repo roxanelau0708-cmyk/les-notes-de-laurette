@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-29",
+    "tags": [
+      "Actualité"
+    ],
+    "regions": [
+      "francophonie"
+    ],
+    "briefs": [
+      {
+        "tag": "Actualité",
+        "title": "Avec l'adoption du budget, 173 000 étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal pour leurs parents à la rentrée 2027",
+        "body": "France Télévisions utilise votre adresse e-mail pour vous adresser la newsletter \"La Quotidienne Société\" et elle est susceptible d'être personnalisée. En vous inscrivant à nos newsletters, vous consentez également à l’utilisation de pixels de suivi et de liens traçants. En savoir plus Ils nous permettent de personnaliser nos communications et de vous proposer des contenus adaptés à vos centres d'intérêt sur d'autres supports. Ces traceurs nous informent notamment de l'ouverture de vos courriels, des liens cliqués et de certaines informations relatives à votre terminal. Ce consentement peut être retiré à tout moment via le lien en bas de chaque newsletter. France Télévisions utilise aussi les pixels de suivi et les liens traçants pour garder la date de dernière ouverture des courriels afin de vous désinscrire automatiquement en cas d'inactivité. Vous pouvez vous désinscrire de ces newsletters à tout moment via le lien en bas de ces newsletters.",
+        "source": "France Info",
+        "pub_date": "29 December 2026",
+        "auto": true,
+        "link": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html#xtor=RSS-3-[lestitres]",
+        "region": "francophonie"
+      }
+    ],
+    "vocab": [],
+    "word_count": 147,
+    "auto": true
+  },
+  {
     "date": "2026-12-28",
     "tags": [
       "Actualité"
@@ -669,30 +693,6 @@
     ],
     "vocab": [],
     "word_count": 273,
-    "auto": true
-  },
-  {
-    "date": "2026-11-29",
-    "tags": [
-      "Actualité"
-    ],
-    "regions": [
-      "francophonie"
-    ],
-    "briefs": [
-      {
-        "tag": "Actualité",
-        "title": "Les prix des produits alimentaires vont augmenter, avertit le ministre du Commerce",
-        "body": "Le ministre du Commerce Serge Papin à Paris, le 17 novembre 2026. (KENZO TRIBOUILLARD / AFP) \"L'inflation dans l'alimentaire est inévitable\". L'avertissement a été lancé par le ministre du Commerce Serge Papin, dans un entretien publié samedi 28 novembre par La Tribune Dimanche, à quelques jours du début des négociations commerciales annuelles entre distributeurs et industriels qui s'annoncent houleuses. Cette inflation, \"les distributeurs l'ont déjà annoncée, même si, face aux difficultés de pouvoir d'achat des Français, ils demandent aux grands industriels de modérer leurs hausses de prix\", a poursuivi le ministre. Il avait reconnu vendredi que les prix des produits alimentaires pourraient augmenter de l'ordre de 4% début 2027. \"Mais la loi Egalim [censée protéger le revenu des agriculteurs dans les négociations] sanctuarise le coût de la matière première agricole dans la construction du prix, avec des indicateurs de coûts de production. Et c'est essentiel pour nos agriculteurs\", a-t-il souligné. Les prix dans l'alimentaire ont augmenté de 1,3% en novembre sur un an, selon les données publiées vendredi par l'Insee. En cause notamment, la flambée des prix des produits frais : +9,4% par rapport à novembre 2025. Article rédigé par franceinfo avec AFP France Télévisions Vous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google. Comment ça marche ?",
-        "source": "France Info",
-        "pub_date": "29 November 2026",
-        "auto": true,
-        "link": "https://www.franceinfo.fr/economie/pouvoir-achat/les-prix-des-produits-alimentaires-vont-augmenter-avertit-le-ministre-du-commerce_8305458.html#xtor=RSS-3-[lestitres]",
-        "region": "francophonie"
-      }
-    ],
-    "vocab": [],
-    "word_count": 214,
     "auto": true
   }
 ]
