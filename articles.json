@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-30",
+    "tags": [
+      "Actualité"
+    ],
+    "regions": [
+      "francophonie"
+    ],
+    "briefs": [
+      {
+        "tag": "Actualité",
+        "title": "Thermostat obligatoire dans les logements neufs, hausse du prix du gaz, revalorisation des pensions de retraite… Ce qui change en janvier",
+        "body": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027 adopté vendredi Logement, travail, santé, justice… Voici tout ce qu'il faut retenir des changements qui s'appliquent dès ce mois de janvier. Après une hausse de 5,8% en décembre, le prix repère de vente de gaz (PRVG), fixé chaque mois par la Commission de régulation de l'énergie (CRE), augmente de 3,9% toutes taxes comprises à partir du 1er janvier, passant de 206,26 euros à 214,37 euros TTC/MWh. Les consommateurs dont les offres sont indexées au PRVG verront donc leurs factures augmenter de 12 euros en moyenne. Les ménages qui ont souscrit une offre à prix fixe ne sont, eux, pas concernés par cette hausse. L'installation d'un thermostat programmable devient obligatoire pour les constructions neuves et les nouvelles parties de bâtiments, à compter du 1er janvier. Ce dispositif permet de réguler la température du logement en fonction des besoins réels du consommateur. Pour les logements existants, l'échéance est reportée au 1er janvier 2030. Les propriétaires auront la charge de faire installer des thermostats, qu'ils occupent leur logement ou qu'ils l'aient mis en location. Les locataires devront, eux, entretenir ces installations. La mise en place de ce dispositif peut entraîner jusqu'à 15% d'économie d'énergie de chauffage, selon l'Agence de l'environnement et de la maîtrise de l'énergie. Les premiers chèques énergie permettant aux foyers modestes de réduire leurs dépenses énergétiques seront envoyés dès le 14 janvier. Pour identifier les personnes éligibles à ce dispositif, l'Agence de services et de paiement croise les données fiscales avec le point de livraison d'électricité du logement. Si vous faites partie des bénéficiaires, le chèque sera envoyé automatiquement. Néanmoins, si vous n'êtes pas identifié spontanément, vous pourrez faire une demande ou une réclamation en ligne ou par courrier à l'ouverture de la campagne 2027, début janvier. Les tarifs postaux augmentent en moyenne de 6,73% au 1er janvier.",
+        "source": "France Info",
+        "pub_date": "30 December 2026",
+        "auto": true,
+        "link": "https://www.franceinfo.fr/economie/pouvoir-achat/thermostat-obligatoire-dans-les-logements-neufs-hausse-du-prix-du-gaz-revalorisation-des-pensions-de-retraite-ce-qui-change-en-janvier_8338436.html#xtor=RSS-3-[lestitres]",
+        "region": "francophonie"
+      }
+    ],
+    "vocab": [],
+    "word_count": 322,
+    "auto": true
+  },
+  {
     "date": "2026-12-29",
     "tags": [
       "Actualité"
@@ -669,30 +693,6 @@
     ],
     "vocab": [],
     "word_count": 346,
-    "auto": true
-  },
-  {
-    "date": "2026-11-30",
-    "tags": [
-      "Technologie"
-    ],
-    "regions": [
-      "francophonie"
-    ],
-    "briefs": [
-      {
-        "tag": "Technologie",
-        "title": "Data centers : comment le climat pourrait rebattre les cartes de leur implantation",
-        "body": "Selon une étude d’Energy4Climate, de l’Institut polytechnique de Paris et de Revaia révélée par La Tribune, le lieu d’implantation fait varier les émissions liées au refroidissement de 700 tonnes de CO₂ par an pour 1 MW, soit 70 000 tonnes sur un campus de 100 MW. En réalité, le mix électrique pèse davantage que la température extérieure. L’Islande, la France et des pays chauds décarbonés (Paraguay, Éthiopie, Kenya, Brésil) s’en sortent mieux que des zones carbonées. Consommation d’eau, émissions de carbone, forts besoins électriques… Les conséquences environnementales des centres de données sont au cœur des débats dans la contestation de ces infrastructures. Mais si le climat était aussi un frein en lui-même à leur développement ? Dans une étude révélée en exclusivité par La Tribune, Philippe Drobinski, directeur d’Energy4Climate à l’Institut polytechnique de Paris, et Adrien Deroubaix, chercheur postdoctoral chez Energy4Climate, prennent le problème à l’envers : quelles sont les conséquences du climat sur les data centers ? Pour fonctionner, un data center nécessite de nombreuses ressources, notamment de l’électricité. Mais une part non négligeable est consacrée au refroidissement. « Plus un centre de données produit de la puissance d’information, plus il produit de la chaleur », souligne Philippe Drobinski, un des auteurs du prochain rapport du Giec. La température extérieure ainsi que l’humidité peuvent ainsi entraîner des conséquences sur la consommation énergétique d’un centre pour contribuer à son refroidissement. « Une même charge de calcul, sous un climat différent, peut nécessiter une quantité d’énergie différente et engendrer un coût différent », arguent les chercheurs dans leurs travaux, rédigés en partenariat avec le fonds d’investissement européen Revaia, Energy4Climate et l’Institut polytechnique de Paris.",
-        "source": "La Tribune",
-        "pub_date": "30 November 2026",
-        "auto": true,
-        "link": "https://www.latribune.fr/article/tech/12585852654562/data-centers-comment-le-climat-pourrait-rebattre-les-cartes-de-leur-implantation",
-        "region": "francophonie"
-      }
-    ],
-    "vocab": [],
-    "word_count": 273,
     "auto": true
   }
 ]
