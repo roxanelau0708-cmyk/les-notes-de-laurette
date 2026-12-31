@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-31",
+    "tags": [
+      "Actualité"
+    ],
+    "regions": [
+      "francophonie"
+    ],
+    "briefs": [
+      {
+        "tag": "Actualité",
+        "title": "Les textes budgétaires pour 2027 promulgués au Journal officiel, la France dotée d'un budget au 1er janvier pour la première fois depuis 2024",
+        "body": "Mercredi, le Conseil constitutionnel, saisi d'un nombre record de recours, a validé la quasi-totalité des deux textes, y compris les mesures les plus contestées du budget de l'Etat, dont le durcissement de la fiscalité des indemnités de licenciement et de rupture conventionnelle, qui s'appliquera aux sommes perçues dès 2026. Ses détracteurs, jusque dans le camp gouvernemental, dénonçaient son éventuelle rétroactivité. Mais l'impôt sur le revenu n'étant dû qu'à la fin de l'année, une règle entrée en vigueur le 31 décembre ne remet pas en cause des \"situations légalement acquises\", a estimé le Conseil constitutionnel. Les Sages ont aussi validé la résiliation anticipée de contrats garantissant aux producteurs d'électricité solaire des tarifs de rachat avantageux, conclus entre 2006 et 2010 et jugés désormais trop coûteux par le gouvernement. Dans le budget de la Sécurité sociale, ils ont en revanche censuré la \"taxe lapin\", pénalité pour les patients qui manquent un rendez-vous médical : si elle poursuit un \"objectif d'intérêt général\", le législateur n'en a précisé ni la \"nature\", ni à qui elle serait due, ont-ils estimé. La publication au Journal officiel des budgets, signés depuis le fort de Brégançon (Var) par Emmanuel Macron, constitue l'ultime étape d'un laborieux parcours parlementaire, marqué par sept recours au 49.3 par le gouvernement. En 2024 et 2025, faute de budget voté à temps, le Parlement avait dû adopter en fin d'année une loi spéciale, et les lois de finances n'avaient été promulguées qu'en février 2025 et 2026. Avec ces budgets, le gouvernement de Sébastien Lecornu entend ramener le déficit public à 5% du PIB en 2027, après 5,4% attendus en 2026, au prix d'un effort de 47 milliards d'euros. Article rédigé par franceinfo avec AFP France Télévisions Vous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google. Comment ça marche ?",
+        "source": "France Info",
+        "pub_date": "31 December 2026",
+        "auto": true,
+        "link": "https://www.franceinfo.fr/economie/budget/les-textes-budgetaires-pour-2027-promulgues-au-journal-officiel-la-france-sera-dotee-d-un-budget-au-1er-janvier-pour-la-premiere-fois-depuis-la-dissolution-de-2024_8350952.html#xtor=RSS-3-[lestitres]",
+        "region": "francophonie"
+      }
+    ],
+    "vocab": [],
+    "word_count": 301,
+    "auto": true
+  },
+  {
     "date": "2026-12-30",
     "tags": [
       "Actualité"
@@ -669,30 +693,6 @@
     ],
     "vocab": [],
     "word_count": 348,
-    "auto": true
-  },
-  {
-    "date": "2026-12-01",
-    "tags": [
-      "Actualité"
-    ],
-    "regions": [
-      "francophonie"
-    ],
-    "briefs": [
-      {
-        "tag": "Actualité",
-        "title": "Près d'un jeune sur cinq avait déjà manifesté avant le dernier mouvement des lycéens et étudiants, révèle le CNRS",
-        "body": "Temps de lecture : 2min \"On veut étudier, pas se faire tabasser\", brandit un lycéen sur une pancarte lors d'une manifestation à Perpignan, le 6 octobre 2026. (MICHEL CLEMENTZ / MAXPPP) Près d'un jeune sur cinq (19,5%), avait déjà participé à une manifestation avant le dernier mouvement des lycéens et étudiants de cet automne, selon une enquête réalisée au printemps dernier par des chercheurs du CNRS, et que France Inter a pu consulter mardi 1er décembre. Cette enquête a pour objet d'évaluer le rapport des 18-29 ans aux institutions comme l'école, et les forces de l'ordre. Et ce que démontre ce travail réalisé auprès de 5 500 jeunes, c'est que le sentiment de défiance envers la police et les gendarmes a un effet sur la participation des jeunes aux manifestations. \"Ce qui se passe aujourd'hui est le fruit d'un rapport compliqué avec les forces de l'ordre et d'un rapport compliqué avec une vision ou un traitement autoritaire de la jeunesse\", explique Vincent Tiberj, un des auteurs de cette enquête et sociologue à Sciences Po Bordeaux et au centre Emile Durkheim de Bordeaux. Cette enquête intitulée \"Demain\" établit qu'environ quatre jeunes sur dix éprouvaient un sentiment de défiance envers les forces de l'ordre. À partir de cette observation, les chercheurs ont analysé leur rapport aux manifestations. \"Le fait d'avoir une défiance à l'endroit de la police ou le sentiment d'avoir été discriminé par la police rajoute une dimension de volonté de participer\" à ces manifestations, précisent-ils. En conséquence, cela \"aboutit à une citoyenneté beaucoup plus expressive, et ce, bien avant les mouvements lycéens qui se sont développés dans les mois qui ont suivi\", selon les auteurs de cette enquête. Ainsi, \"le degré de confiance envers la police et la gendarmerie, lequel s’élève dans l’échantillon national à 66 % parmi les enquêtés déclarant être perçus comme blancs\", ce chiffre baisse à \"50 % parmi ceux se considérant perçus comme arabes et 47 % pour ceux s’estimant perçus comme noirs\". La confiance que les jeunes peuvent avoir en la police dépend donc aussi de \"l'origine ethnoraciale\" des personnes interrogées.",
-        "source": "France Info",
-        "pub_date": "1 December 2026",
-        "auto": true,
-        "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/pres-d-un-jeune-sur-cinq-avait-deja-manifeste-avant-le-dernier-mouvement-des-lyceens-et-etudiants-revele-le-cnrs_8309907.html#xtor=RSS-3-[lestitres]",
-        "region": "francophonie"
-      }
-    ],
-    "vocab": [],
-    "word_count": 346,
     "auto": true
   }
 ]
