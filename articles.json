@@ -1,5 +1,29 @@
 [
   {
+    "date": "2027-01-01",
+    "tags": [
+      "Actualité"
+    ],
+    "regions": [
+      "francophonie"
+    ],
+    "briefs": [
+      {
+        "tag": "Actualité",
+        "title": "Galaxies mystérieuses et planètes naines... L'intelligence artificielle révolutionne l'astronomie",
+        "body": "Temps de lecture : 2min Pluton est une planète naine, ce que serait aussi celle découverte grâce à l'IA. (NEMES LASZLO / SCIENCE PHOTO LIBRA / NLA / VIA AFP) Depuis plus de 35 ans, le télescope spatial Hubble photographie l'Univers. Mais ses archives renferment encore de nombreux trésors. Le 27 janvier 2026, l'Agence spatiale européenne a dévoilé les résultats des travaux de deux de ses chercheurs, David O'Ryan et Pablo Gómez, qui ont développé un outil d'intelligence artificielle baptisé AnomalyMatch. En seulement deux jours et demi, leur intelligence artificielle a passé au crible près de 100 millions de vignettes astronomiques. Un travail qui aurait nécessité près de 38 ans pour un astronome, selon leur estimation. Les deux chercheurs ont ainsi identifié plus de 800 objets célestes jusque-là non documentés dans la littérature scientifique. Parmi eux, des galaxies en train d'entrer en collision, d'autres qui ressemblent à des méduses, avec d'immenses tentacules de gaz, ou encore des disques de poussières dans lesquels peuvent se former des planètes. Dans leur étude publiée dans la revue scientifique Astronomy & Astrophysics, les deux chercheurs présentent également des objets célestes qu'ils ne sont pas parvenus à classer. \"Mes moments préférés, ce sont ceux où David me répond : Je ne suis pas vraiment sûr de ce que c'est. Alors on va interroger deux ou trois autres collègues. […] Mais il est aussi arrivé que personne n'ait la moindre idée de ce que c'était\", raconte à franceinfo Pablo Gómez. \"C'est passionnant, parce qu'il pourrait s'agir de quelque chose que nous n'avons jamais vu auparavant, qui pourrait nous révéler des phénomènes physiques que nous ne comprenons pas encore\", poursuit le chercheur. Mais comment apprendre à une intelligence artificielle à reconnaître quelque chose dont nous ignorons jusqu'à l'existence ? Notamment en lui apprenant à écarter ce que nous connaissons déjà, puis en affinant progressivement ses recherches grâce à l'expertise des astronomes. Les deux chercheurs s'attaquent désormais aux données du télescope spatial européen Euclid. Près d'un milliard d'objets célestes à examiner, grâce à une intelligence artificielle désormais capable d'analyser mille images par seconde, sans nécessiter de centre de données.",
+        "source": "France Info",
+        "pub_date": "1 January 2027",
+        "auto": true,
+        "link": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/galaxies-mysterieuses-et-planetes-naines-l-intelligence-artificielle-revolutionne-l-astronomie_8314524.html#xtor=RSS-3-[lestitres]",
+        "region": "francophonie"
+      }
+    ],
+    "vocab": [],
+    "word_count": 351,
+    "auto": true
+  },
+  {
     "date": "2026-12-31",
     "tags": [
       "Actualité"
