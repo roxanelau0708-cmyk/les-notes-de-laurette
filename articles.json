@@ -1,5 +1,29 @@
 [
   {
+    "date": "2027-01-02",
+    "tags": [
+      "Actualité"
+    ],
+    "regions": [
+      "francophonie"
+    ],
+    "briefs": [
+      {
+        "tag": "Actualité",
+        "title": "Visualisez les nouveaux tarifs des TGV qui entrent en vigueur en 2027",
+        "body": "Un TGV en gare de Lyon, à Paris, le vendredi 6 novembre 2026. (THOMAS SAMSON / AFP) Les prix des trains changent en 2027. A partir de samedi 2 janvier, la nouvelle grille tarifaire de la SNCF entre en vigueur pour l'année. Les prix des billets de TGV Inoui vont augmenter de 1,5% en moyenne mais les tarifs des Ouigo et des cartes d'abonnement ou de réduction ne changeront pas, a annoncé la compagnie ferroviaire mardi 29 décembre. Si la SNCF se félicite d'une augmentation qui reste en dessous de l'inflation pour la cinquième année consécutive, dans le détail il est difficile de savoir exactement à quel prix seront affichés les trains qui circuleront cette année. Avec la tarification dynamique, plus le train se remplit, plus les billets sont chers. Mais l'entreprise a mis en ligne le prix minimum et maximum d'un billet pour chaque liaison en TGV. A partir de ces données, franceinfo a sélectionné des lignes qui relient parmi les plus grandes villes de l'Hexagone pour visualiser la fourchette de prix dans laquelle se trouveront les billets. Tous les tarifs affichés dans notre infographie sont ceux d'un billet en seconde classe, sans réduction ou carte avantage. Sur les grandes lignes qui relient Paris aux principales gares de l'Hexagone une grande majorité des tarifs débutent entre 20 et 30 euros. Le trajet entre Lille et Paris débute lui à 15 euros. A l'inverse, la ligne qui traverse une grande partie du pays entre Lille et Bordeaux démarre à 46 euros. Certains tarifs maximums peuvent grimper très haut. Un aller entre Nice et Paris pourra ainsi coûter jusqu'à 162 euros sans carte de réduction. \"Aucune augmentation des prix n'est par ailleurs prévue sur [les TGV à bas coût] Ouigo\", détaille la SNCF dans son communiqué. Cette alternative bloque alors les prix d'un voyage entre Paris et Nice entre 19 euros et 119 euros. Sur d'autres lignes, les réductions sont moins flagrantes. Un trajet de Paris à Rennes qui coûte entre 20,50 euros et 104 euros avec un TGV Inoui sera compris entre 16 et 99 euros dans un train Ouigo. Retrouvez tous les tarifs des voyages depuis ou vers votre gare en fonction des réductions liées aux cartes avantages de la SNCF dans ce moteur de recherche.",
+        "source": "France Info",
+        "pub_date": "2 January 2027",
+        "auto": true,
+        "link": "https://www.franceinfo.fr/economie/transports/sncf/visualisez-les-nouveaux-tarifs-des-tgv-qui-entrent-en-vigueur-en-2027_8349848.html#xtor=RSS-3-[lestitres]",
+        "region": "francophonie"
+      }
+    ],
+    "vocab": [],
+    "word_count": 377,
+    "auto": true
+  },
+  {
     "date": "2027-01-01",
     "tags": [
       "Actualité"
@@ -693,30 +717,6 @@
     ],
     "vocab": [],
     "word_count": 147,
-    "auto": true
-  },
-  {
-    "date": "2026-12-03",
-    "tags": [
-      "Actualité"
-    ],
-    "regions": [
-      "francophonie"
-    ],
-    "briefs": [
-      {
-        "tag": "Actualité",
-        "title": "La baisse du nombre d'élèves est une occasion \"historique\" pour \"faire évoluer le système scolaire\", selon la Cour des comptes",
-        "body": "Temps de lecture : 1min Photo d'illustration d'une classe de primaire. (ST?PHANIE PARA / MAXPPP) Alors que la France comptera 1,7 million d'élèves en moins d'ici à 2035, la Cour des comptes appelle l'État et les collectivités à se saisir de cette occasion \"historique\" pour faire \"évoluer le système scolaire\", rapporte France Inter mercredi 2 décembre. Pour les magistrats financiers de la rue Cambon, \"cette baisse démographique pourrait être le catalyseur d'une réforme que l'on n'a pas su faire jusque-là\". Selon les projections du ministère de l'Éducation nationale, les effectifs scolaires passeraient de 12,3 millions en 2017 à 10,1 millions en 2035, soit une baisse de près de 18%, ce qui induira mécaniquement une moindre dépense sur la masse salariale des enseignants (entre 7 et 9 milliards d'euros en 2035). Si la baisse du nombre d'élèves peut et doit permettre de réduire le déficit public, selon la Cour des comptes, celle-ci avance également une série de pistes pour mettre à profit ce \"dividende démographique\" : allègement des classes, revalorisation du salaire des enseignants ou des AESH. Elle plaide de nouveau pour la création de davantage de cités scolaires (qui regroupent école, collège et lycée). Dans le premier degré, le rapport recommande aussi de \"systématiser\" les regroupements pédagogiques intercommunaux (RPI) : la maternelle dans une commune, les classes de CP jusqu'au CE2 dans une autre, et puis du CM1 au CM2 dans une troisième. Cela pour permettre de conserver un maillage territorial et une dynamique dans les territoires. La Cour des comptes formule aussi des propositions moins consensuelles, telles que le développement de la bivalence des professeurs au collège, c'est-à-dire l'enseignement de deux matières pour garantir un temps plein quand le nombre d'élèves diminue. Elle propose également de revoir le statut de directeur d'école en lui donnant une autorité hiérarchique qu'il n'a pas aujourd'hui. Enfin, la Cour des comptes invite à revoir la clé de répartition, système qui régit le financement de l'enseignement privé sous contrat. Ces établissements sont moins touchés par la baisse démographique et ne respectent pas leurs objectifs de mixité sociale, rappelle la Cour des comptes.",
-        "source": "France Info",
-        "pub_date": "2 December 2026",
-        "auto": true,
-        "link": "https://www.franceinfo.fr/societe/education/la-baisse-du-nombre-d-eleves-est-une-occasion-historique-pour-faire-evoluer-le-systeme-scolaire-selon-la-cour-des-comptes_8311410.html#xtor=RSS-3-[lestitres]",
-        "region": "francophonie"
-      }
-    ],
-    "vocab": [],
-    "word_count": 348,
     "auto": true
   }
 ]
